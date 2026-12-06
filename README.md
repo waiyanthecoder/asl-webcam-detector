@@ -1,4 +1,4 @@
-\# ASL Webcam Detector
+# ASL Webcam Detector
 
 
 
@@ -6,7 +6,7 @@ This desktop app helps beginners practice static American Sign Language (ASL) ha
 
 
 
-\## Run the app on Windows
+ Run the app on Windows
 
 
 
@@ -48,7 +48,7 @@ Keep the app at its normal window size for the demo. Hold a sign steady with you
 
 
 
-\## Dataset and training
+ Dataset and training
 
 
 
@@ -60,7 +60,7 @@ We fine-tuned the \[Ultralytics YOLOv8n model](https://docs.ultralytics.com/mode
 
 
 
-\## Results
+ Results
 
 
 
