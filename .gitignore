@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+dataset_raw/
+dataset_static/
+runs/
+report_figures/
+yolov8n.pt
+first-detection.jpg
